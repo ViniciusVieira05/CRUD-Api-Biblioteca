@@ -1,0 +1,174 @@
+{
+  "info": {
+    "name": "API Biblioteca - Projeto Integrador",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "RF01 - Cadastrar Dom Casmurro",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/livros",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Dom Casmurro\",\n  \"autor\": \"Machado de Assis\",\n  \"genero\": \"Romance\",\n  \"anoPublicacao\": 1899,\n  \"disponivel\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "RF01 - Cadastrar O Hobbit",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/livros",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"O Hobbit\",\n  \"autor\": \"J. R. R. Tolkien\",\n  \"genero\": \"Fantasia\",\n  \"anoPublicacao\": 1937,\n  \"disponivel\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "RF01 - Cadastrar Vidas Secas",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/livros",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Vidas Secas\",\n  \"autor\": \"Graciliano Ramos\",\n  \"genero\": \"Romance\",\n  \"anoPublicacao\": 1938,\n  \"disponivel\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "RF02 - Listar livros",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/livros"
+      }
+    },
+    {
+      "name": "RF03 - Consultar por ID (1)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/livros/1"
+      }
+    },
+    {
+      "name": "RF03 - Consultar ID inexistente (404)",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/livros/9999"
+      }
+    },
+    {
+      "name": "RF04 - Atualizar livro 1",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/livros/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Dom Casmurro\",\n  \"autor\": \"Machado de Assis\",\n  \"genero\": \"Romance\",\n  \"anoPublicacao\": 1899,\n  \"disponivel\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "RF04 - Atualizar ID inexistente (404)",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/livros/9999",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"titulo\": \"Dom Casmurro\",\n  \"autor\": \"Machado de Assis\",\n  \"genero\": \"Romance\",\n  \"anoPublicacao\": 1899,\n  \"disponivel\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "RF05 - Excluir livro 3 (204)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/livros/3"
+      }
+    },
+    {
+      "name": "RF05 - Excluir ID inexistente (404)",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/livros/9999"
+      }
+    },
+    {
+      "name": "RF06 - Buscar por titulo",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/livros/busca?titulo=hobbit"
+      }
+    },
+    {
+      "name": "RF06 - Filtrar por genero",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/livros/genero/Romance"
+      }
+    },
+    {
+      "name": "RF06 - Listar disponiveis",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/livros/disponiveis"
+      }
+    }
+  ]
+}
