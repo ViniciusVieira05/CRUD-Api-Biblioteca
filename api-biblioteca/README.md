@@ -2,7 +2,7 @@
 
 IFPI Campus Corrente | ADS — Módulo IV | Programação para Internet II | Prof. Misael Costa Júnior
 
-**Dupla:** _Nome 1_ e _Nome 2_
+**Grupo:** Vinicius Vieira, Marina Santos, Klesly Rocha
 
 ## 1. Sobre o projeto
 
